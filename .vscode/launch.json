@@ -1,0 +1,15 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C++: Debug Macro Test",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/macro-test",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "C++: Build Macro Test"
+        }
+    ]
+}
