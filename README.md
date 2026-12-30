@@ -19,8 +19,12 @@ Later phases are planned, not yet written: input validation and conditionals; lo
 
 ## Student workflow
 
-The publication target is `ericchapman80/programming-intro-cpp-bootcamp` on GitHub. Publication is pending verification. Once available, follow [Start Today](START_HERE.md) to fork it into your account and clone your fork under `~/projects`, just as in the Python bootcamp. `origin` points to your fork; `upstream` points to the instructor curriculum.
+The public curriculum is [ericchapman80/programming-intro-cpp-bootcamp](https://github.com/ericchapman80/programming-intro-cpp-bootcamp). Follow [Start Today](START_HERE.md) to fork it into your account and clone your fork under `~/projects`, just as in the Python bootcamp. `origin` points to your fork; `upstream` points to the instructor curriculum.
 
 For each phase: create a branch, complete and test the work, write a reflection, commit only intended files, push to your fork, and open a PR into your fork's `main`. Demo your work before review and merge. Keep student app work out of the instructor curriculum repository. No ZIP delivery or separate `git init` is needed when cloning.
 
 See [AI guidelines](AI_GUIDELINES.md) and [Start Today](START_HERE.md).
+
+## Overall goals and continuation
+
+Macro Ledger is the evolving project for the whole course. See [Project goals and AI handoff](PROJECT_HANDOFF.md) for the proposed Phase 00–10 roadmap, repository separation, verified results, and next tasks. Only Phase 00 and Phase 01 are currently authored. Full instructor solutions belong in a separate private repository, including any solution branches.

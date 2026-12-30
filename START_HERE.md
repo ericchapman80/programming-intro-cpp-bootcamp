@@ -4,9 +4,9 @@ You already know Python. Today you will learn the C++ edit → compile → run c
 
 ## Get the curriculum from GitHub
 
-Publication target: https://github.com/ericchapman80/programming-intro-cpp-bootcamp (publication still pending verification).
+Public curriculum: https://github.com/ericchapman80/programming-intro-cpp-bootcamp.
 
-Once the repository is available, sign in to GitHub as yourself, open that repository, and select **Fork**. Create your fork in your own account, as you did in the Python bootcamp. Do not create a new empty repository or download a ZIP.
+Sign in to GitHub as yourself, open that repository, and select **Fork**. Create your fork in your own account, as you did in the Python bootcamp. Do not create a new empty repository or download a ZIP.
 
 For Riley's account `its-arynriley`, after creating the fork:
 
