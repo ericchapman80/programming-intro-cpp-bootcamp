@@ -19,10 +19,8 @@ Later phases are planned, not yet written: input validation and conditionals; lo
 
 ## Student workflow
 
-Once a GitHub repository URL is provided, fork the instructor curriculum repository and clone your fork under `~/projects`. Set `origin` to your fork and `upstream` to the instructor repository. Verify with `git remote -v`; no remote URL is supplied until publication.
+The publication target is `ericchapman80/programming-intro-cpp-bootcamp` on GitHub. Publication is pending verification. Once available, follow [Start Today](START_HERE.md) to fork it into your account and clone your fork under `~/projects`, just as in the Python bootcamp. `origin` points to your fork; `upstream` points to the instructor curriculum.
 
-For each phase: create a branch, complete and test the work, write a reflection, commit only intended files, push to your fork, and open a PR into your fork's `main`. Demo your work before review and merge. Keep student app work out of the instructor curriculum repository.
-
-If working from a local folder before publication, you can complete the technical lesson and save your reflection. The instructor can supply this folder as a ZIP today. On your Mac, extract it under `~/projects`, then run `git init -b main`, `git add .`, and `git commit -m "Start C++ bootcamp"` once, if no `.git` directory exists. GitHub delivery remains pending until real remotes are configured.
+For each phase: create a branch, complete and test the work, write a reflection, commit only intended files, push to your fork, and open a PR into your fork's `main`. Demo your work before review and merge. Keep student app work out of the instructor curriculum repository. No ZIP delivery or separate `git init` is needed when cloning.
 
 See [AI guidelines](AI_GUIDELINES.md) and [Start Today](START_HERE.md).
